@@ -1,0 +1,173 @@
+﻿LOG 2023/08/15
+Save Path: C:\Users\张海燕\桌面\rrs\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\Logs
+Task Start: 2023/08/15 15:31:40
+Task CommandLine: "C:\Users\张海燕\桌面\rrs\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\N_m3u8DL-CLI_v3.0.2.exe" "https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/mixed.m3u8" --workDir "D:\download" --saveName "魔鬼" 
+
+15:31:40.917 / (NORMAL) 开始解析 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/mixed.m3u8
+15:31:43.954 / (NORMAL) 写出meta.json
+15:31:44.071 / (NORMAL) 开始下载文件
+15:31:45.811 / (NORMAL) 读取文件信息...
+15:31:45.886 / (NORMAL) PID 0x100: Video h264, yuv420p(progressive), 1080x606 [SAR 404:405 DAR 16:9], 23.98 fps, 23.98 tbr, 90k tbn, 47.95 tbc
+15:31:45.887 / (NORMAL) PID 0x101: Audio aac, 44100 Hz, stereo, fltp, 65 kb/s
+15:32:01.527 / (ERROR) DOWN: 操作超时 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000256.ts
+15:32:02.536 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000256.ts
+15:34:11.587 / (ERROR) DOWN: 操作已超时。 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000291.ts
+15:34:12.602 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000291.ts
+15:34:14.487 / (ERROR) DOWN: 操作已超时。 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000880.ts
+15:34:15.491 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000880.ts
+15:35:38.872 / (ERROR) DOWN: 操作已超时。 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000493.ts
+15:35:39.879 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000493.ts
+15:36:39.553 / (ERROR) DOWN: 操作已超时。 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000905.ts
+15:36:40.569 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000905.ts
+15:37:23.049 / (ERROR) DOWN: 操作超时 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000682.ts
+15:37:24.056 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn1.com/20220516/5835_75329fe6/1200k/hls/9c6bdf79b53000682.ts
+15:38:11.721 / (NORMAL) 开始合并分片...
+15:38:20.711 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_000.ts
+15:38:20.807 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_001.ts
+15:38:20.880 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_002.ts
+15:38:20.952 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_003.ts
+15:38:21.027 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_004.ts
+15:38:21.103 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_005.ts
+15:38:21.171 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_006.ts
+15:38:21.242 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_007.ts
+15:38:21.325 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_008.ts
+15:38:21.404 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_009.ts
+15:38:21.481 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_010.ts
+15:38:21.551 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_011.ts
+15:38:21.620 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_012.ts
+15:38:21.695 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_013.ts
+15:38:21.769 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_014.ts
+15:38:21.842 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_015.ts
+15:38:21.894 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_016.ts
+15:38:21.966 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_017.ts
+15:38:22.044 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_018.ts
+15:38:22.104 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_019.ts
+15:38:22.178 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_020.ts
+15:38:22.255 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_021.ts
+15:38:22.330 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_022.ts
+15:38:22.400 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_023.ts
+15:38:22.469 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_024.ts
+15:38:22.550 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_025.ts
+15:38:22.613 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_026.ts
+15:38:22.683 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_027.ts
+15:38:22.755 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_028.ts
+15:38:22.827 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_029.ts
+15:38:22.907 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_030.ts
+15:38:22.982 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_031.ts
+15:38:23.048 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_032.ts
+15:38:23.125 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_033.ts
+15:38:23.189 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_034.ts
+15:38:23.257 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_035.ts
+15:38:23.317 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_036.ts
+15:38:23.388 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_037.ts
+15:38:23.453 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_038.ts
+15:38:23.522 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_039.ts
+15:38:23.595 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_040.ts
+15:38:23.673 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_041.ts
+15:38:23.749 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_042.ts
+15:38:23.833 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_043.ts
+15:38:23.918 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_044.ts
+15:38:24.012 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_045.ts
+15:38:24.083 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_046.ts
+15:38:24.169 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_047.ts
+15:38:24.244 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_048.ts
+15:38:24.320 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_049.ts
+15:38:24.392 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_050.ts
+15:38:24.478 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_051.ts
+15:38:24.554 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_052.ts
+15:38:24.630 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_053.ts
+15:38:24.708 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_054.ts
+15:38:24.796 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_055.ts
+15:38:24.871 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_056.ts
+15:38:24.958 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_057.ts
+15:38:25.035 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_058.ts
+15:38:25.117 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_059.ts
+15:38:25.204 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_060.ts
+15:38:25.312 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_061.ts
+15:38:25.423 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_062.ts
+15:38:25.505 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_063.ts
+15:38:25.589 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_064.ts
+15:38:25.668 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_065.ts
+15:38:25.770 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_066.ts
+15:38:25.851 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_067.ts
+15:38:25.934 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_068.ts
+15:38:26.031 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_069.ts
+15:38:26.120 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_070.ts
+15:38:26.213 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_071.ts
+15:38:26.292 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_072.ts
+15:38:26.376 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_073.ts
+15:38:26.450 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_074.ts
+15:38:26.530 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_075.ts
+15:38:26.607 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_076.ts
+15:38:26.696 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_077.ts
+15:38:26.779 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_078.ts
+15:38:26.871 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_079.ts
+15:38:26.939 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_080.ts
+15:38:27.031 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_081.ts
+15:38:27.115 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_082.ts
+15:38:27.203 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_083.ts
+15:38:27.298 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_084.ts
+15:38:27.382 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_085.ts
+15:38:27.475 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_086.ts
+15:38:27.550 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_087.ts
+15:38:27.628 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_088.ts
+15:38:27.729 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_089.ts
+15:38:27.833 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_090.ts
+15:38:27.924 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_091.ts
+15:38:28.034 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_092.ts
+15:38:28.131 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_093.ts
+15:38:28.228 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_094.ts
+15:38:28.318 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_095.ts
+15:38:28.402 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_096.ts
+15:38:28.504 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_097.ts
+15:38:28.590 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_098.ts
+15:38:28.667 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_099.ts
+15:38:28.741 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_100.ts
+15:38:28.814 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_101.ts
+15:38:28.885 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_102.ts
+15:38:28.961 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_103.ts
+15:38:29.035 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_104.ts
+15:38:29.109 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_105.ts
+15:38:29.187 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_106.ts
+15:38:29.266 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_107.ts
+15:38:29.372 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_108.ts
+15:38:29.455 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_109.ts
+15:38:29.539 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_110.ts
+15:38:29.619 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_111.ts
+15:38:29.708 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_112.ts
+15:38:29.793 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_113.ts
+15:38:29.880 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_114.ts
+15:38:29.971 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_115.ts
+15:38:30.090 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_116.ts
+15:38:30.193 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_117.ts
+15:38:30.296 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_118.ts
+15:38:30.403 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_119.ts
+15:38:30.499 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_120.ts
+15:38:30.587 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_121.ts
+15:38:30.686 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_122.ts
+15:38:30.773 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_123.ts
+15:38:30.881 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_124.ts
+15:38:30.988 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_125.ts
+15:38:31.088 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_126.ts
+15:38:31.179 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_127.ts
+15:38:31.259 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_128.ts
+15:38:31.340 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_129.ts
+15:38:31.420 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_130.ts
+15:38:31.508 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_131.ts
+15:38:31.590 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_132.ts
+15:38:31.679 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_133.ts
+15:38:31.764 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_134.ts
+15:38:31.849 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_135.ts
+15:38:31.920 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_136.ts
+15:38:32.013 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_137.ts
+15:38:32.117 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_138.ts
+15:38:32.204 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_139.ts
+15:38:32.322 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_140.ts
+15:38:32.444 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_141.ts
+15:38:35.674 / (NORMAL) 结果输出至 [ffreport.log]
+15:38:35.675 / (NORMAL) 任务结束
+
+Task End: 2023/08/15 15:38:35
+File: D:\download\魔鬼.mp4
+
+

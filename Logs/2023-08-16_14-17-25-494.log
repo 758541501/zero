@@ -1,0 +1,44 @@
+﻿LOG 2023/08/16
+Save Path: C:\Users\张海燕\桌面\rrs\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\Logs
+Task Start: 2023/08/16 14:17:25
+Task CommandLine: "C:\Users\张海燕\桌面\rrs\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\N_m3u8DL-CLI_v3.0.2.exe" "https://vip.lz-cdn5.com/20220803/38870_71d2145b/1200k/hls/mixed.m3u8" --workDir "D:\download" --saveName "爱死机3，8" 
+
+14:17:25.498 / (NORMAL) 开始解析 https://vip.lz-cdn5.com/20220803/38870_71d2145b/1200k/hls/mixed.m3u8
+14:17:28.250 / (NORMAL) 写出meta.json
+14:17:28.405 / (NORMAL) 开始下载文件
+14:17:30.108 / (NORMAL) 读取文件信息...
+14:17:30.155 / (NORMAL) PID 0x100: Video h264, yuv420p(progressive), 1080x606 [SAR 404:405 DAR 16:9], 24 fps, 24 tbr, 90k tbn, 48 tbc
+14:17:30.155 / (NORMAL) PID 0x101: Audio aac, 44100 Hz, stereo, fltp, 55 kb/s
+14:19:23.258 / (NORMAL) 开始合并分片...
+14:19:23.421 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_00.ts
+14:19:23.471 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_01.ts
+14:19:23.528 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_02.ts
+14:19:23.588 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_03.ts
+14:19:23.646 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_04.ts
+14:19:23.707 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_05.ts
+14:19:23.765 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_06.ts
+14:19:23.827 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_07.ts
+14:19:23.889 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_08.ts
+14:19:23.952 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_09.ts
+14:19:24.020 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_10.ts
+14:19:24.089 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_11.ts
+14:19:24.148 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_12.ts
+14:19:24.215 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_13.ts
+14:19:24.276 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_14.ts
+14:19:24.334 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_15.ts
+14:19:24.375 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_16.ts
+14:19:24.439 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_17.ts
+14:19:24.494 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_18.ts
+14:19:24.557 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_19.ts
+14:19:24.627 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_20.ts
+14:19:24.683 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_21.ts
+14:19:24.741 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_22.ts
+14:19:24.796 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_23.ts
+14:19:24.855 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_24.ts
+14:19:25.317 / (NORMAL) 结果输出至 [ffreport.log]
+14:19:25.319 / (NORMAL) 任务结束
+
+Task End: 2023/08/16 14:19:25
+File: D:\download\爱死机3，8.mp4
+
+

@@ -1,0 +1,53 @@
+﻿LOG 2023/08/16
+Save Path: C:\Users\张海燕\桌面\rrs\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\Logs
+Task Start: 2023/08/16 20:45:58
+Task CommandLine: "C:\Users\张海燕\桌面\rrs\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\N_m3u8DL-CLI_v3.0.2.exe" "https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/mixed.m3u8" --workDir "D:\download" --saveName "32232" 
+
+20:45:58.884 / (NORMAL) 开始解析 https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/mixed.m3u8
+20:46:03.427 / (NORMAL) 写出meta.json
+20:46:03.507 / (NORMAL) 开始下载文件
+20:46:06.906 / (NORMAL) 读取文件信息...
+20:46:06.947 / (NORMAL) PID 0x100: Video h264, yuv420p(progressive), 1280x720, 24 fps, 24 tbr, 90k tbn, 48 tbc
+20:46:06.951 / (NORMAL) PID 0x101: Audio aac, 44100 Hz, stereo, fltp, 143 kb/s
+20:47:08.068 / (ERROR) DOWN: 操作超时 https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/af9b482b20a000209.ts
+20:47:09.071 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/af9b482b20a000209.ts
+20:47:54.033 / (ERROR) DOWN: 操作已超时。 https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/af9b482b20a000169.ts
+20:47:55.047 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/af9b482b20a000169.ts
+20:47:58.465 / (ERROR) DOWN: 操作已超时。 https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/af9b482b20a000214.ts
+20:47:59.484 / (ERROR) DOWN: AUTO RETRY 1/3 https://vip.lz-cdn16.com/20230430/19531_fbc1cbb1/2000k/hls/af9b482b20a000214.ts
+20:48:30.036 / (NORMAL) 开始合并分片...
+20:48:30.275 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_00.ts
+20:48:30.331 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_01.ts
+20:48:30.385 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_02.ts
+20:48:30.458 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_03.ts
+20:48:30.527 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_04.ts
+20:48:30.605 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_05.ts
+20:48:30.669 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_06.ts
+20:48:30.725 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_07.ts
+20:48:30.789 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_08.ts
+20:48:30.874 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_09.ts
+20:48:30.949 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_10.ts
+20:48:31.019 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_11.ts
+20:48:31.112 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_12.ts
+20:48:31.200 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_13.ts
+20:48:31.277 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_14.ts
+20:48:31.349 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_15.ts
+20:48:31.400 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_16.ts
+20:48:31.467 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_17.ts
+20:48:31.528 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_18.ts
+20:48:31.597 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_19.ts
+20:48:31.671 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_20.ts
+20:48:31.747 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_21.ts
+20:48:31.812 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_22.ts
+20:48:31.881 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_23.ts
+20:48:31.964 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_24.ts
+20:48:32.031 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_25.ts
+20:48:32.089 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_26.ts
+20:48:32.153 / (NORMAL) 将文件转换到 MPEG-TS 封装：Part_27.ts
+20:48:32.777 / (NORMAL) 结果输出至 [ffreport.log]
+20:48:32.777 / (NORMAL) 任务结束
+
+Task End: 2023/08/16 20:48:32
+File: D:\download\32232.mp4
+
+

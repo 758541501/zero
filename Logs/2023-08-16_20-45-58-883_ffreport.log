@@ -1,0 +1,35 @@
+ffmpeg started on 2023-08-16 at 20:48:32
+Report written to "C:/Users/ÕÅº£Ñà/×ÀÃæ/rrs/N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG/Logs/2023-08-16_20-45-58-883_ffreport.log"
+Command line:
+"C:\\Users\\\xd5\xc5\xba\xa3\xd1\xe0\\\xd7\xc0\xc3\xe6\\rrs\\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\\ffmpeg.exe" -loglevel warning -i "concat:Part_00.ts|Part_01.ts|Part_02.ts|Part_03.ts|Part_04.ts|Part_05.ts|Part_06.ts|Part_07.ts|Part_08.ts|Part_09.ts|Part_10.ts|Part_11.ts|Part_12.ts|Part_13.ts|Part_14.ts|Part_15.ts|Part_16.ts|Part_17.ts|Part_18.ts|Part_19.ts|Part_20.ts|Part_21.ts|Part_22.ts|Part_23.ts|Part_24.ts|Part_25.ts|Part_26.ts|Part_27.ts|" -map "0:v?" -map "0:a?" -map "0:s?" -metadata "date=2023-08-16T20:48:32.2154771+08:00" -metadata "encoding_tool=" -metadata "title=" -metadata "copyright=" -metadata "comment=" -metadata:s:a:0 "handler_name=" -metadata:s:a:0 "handler=" -c copy -y -bsf:a aac_adtstoasc "D:\\download\\32232.mp4"
+ffmpeg version N-94813-g85386c36e3-ffmpeg-for-N_m3u8DL-CLI Copyright (c) 2000-2019 the FFmpeg developers
+  built with gcc 8.2.0 (GCC)
+  libavutil      56. 35.100 / 56. 35.100
+  libavcodec     58. 56.101 / 58. 56.101
+  libavformat    58. 32.104 / 58. 32.104
+  libavfilter     7. 58.102 /  7. 58.102
+  libavresample   4.  0.  0 /  4.  0.  0
+  libswresample   3.  6.100 /  3.  6.100
+Input #0, mpegts, from 'concat:Part_00.ts|Part_01.ts|Part_02.ts|Part_03.ts|Part_04.ts|Part_05.ts|Part_06.ts|Part_07.ts|Part_08.ts|Part_09.ts|Part_10.ts|Part_11.ts|Part_12.ts|Part_13.ts|Part_14.ts|Part_15.ts|Part_16.ts|Part_17.ts|Part_18.ts|Part_19.ts|Part_20.ts|Part_21.ts|Part_22.ts|Part_23.ts|Part_24.ts|Part_25.ts|Part_26.ts|Part_27.ts|':
+  Duration: 00:00:23.26, start: 1.437111, bitrate: 64393 kb/s
+  Program 1 
+    Metadata:
+      service_name    : Service01
+      service_provider: FFmpeg
+    Stream #0:0[0x100]: Video: h264 ([27][0][0][0] / 0x001B), yuv420p(progressive), 1280x720, 24 fps, 24 tbr, 90k tbn, 48 tbc
+    Stream #0:1[0x101](und): Audio: aac ([15][0][0][0] / 0x000F), 44100 Hz, stereo, fltp, 146 kb/s
+Output #0, mp4, to 'D:\download\32232.mp4':
+  Metadata:
+    date            : 2023-08-16T20:48:32.2154771+08:00
+    encoder         : Lavf58.32.104
+    Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(progressive), 1280x720, q=2-31, 24 fps, 24 tbr, 90k tbn, 90k tbc
+    Stream #0:1(und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 146 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+[mp4 @ 04160680] Non-monotonous DTS in output stream 0:1; previous: 27776139, current: 27774026; changing to 27776140. This may result in incorrect timestamps in the output file.
+[mp4 @ 04160680] Non-monotonous DTS in output stream 0:1; previous: 27776140, current: 27775050; changing to 27776141. This may result in incorrect timestamps in the output file.
+[mp4 @ 04160680] Non-monotonous DTS in output stream 0:1; previous: 27776141, current: 27776074; changing to 27776142. This may result in incorrect timestamps in the output file.
+frame=24781 fps=0.0 q=-1.0 size=  168960kB time=00:17:16.91 bitrate=1334.8kbits/s speed=2.07e+03x    frame=25054 fps=0.0 q=-1.0 Lsize=  172569kB time=00:17:28.56 bitrate=1348.2kbits/s speed=2.04e+03x    
+video:155825kB audio:15862kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.513892%

@@ -1,0 +1,34 @@
+ffmpeg started on 2023-08-16 at 14:09:30
+Report written to "C:/Users/ÕÅº£Ñà/×ÀÃæ/rrs/N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG/Logs/2023-08-16_14-08-23-851_ffreport.log"
+Command line:
+"C:\\Users\\\xd5\xc5\xba\xa3\xd1\xe0\\\xd7\xc0\xc3\xe6\\rrs\\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\\ffmpeg.exe" -loglevel warning -i "concat:Part_00.ts|Part_01.ts|Part_02.ts|Part_03.ts|Part_04.ts|Part_05.ts|Part_06.ts|Part_07.ts|Part_08.ts|Part_09.ts|Part_10.ts|Part_11.ts|Part_12.ts|Part_13.ts|Part_14.ts|Part_15.ts|Part_16.ts|Part_17.ts|Part_18.ts|Part_19.ts|Part_20.ts|Part_21.ts|" -map "0:v?" -map "0:a?" -map "0:s?" -metadata "date=2023-08-16T14:09:30.0903060+08:00" -metadata "encoding_tool=" -metadata "title=" -metadata "copyright=" -metadata "comment=" -metadata:s:a:0 "handler_name=" -metadata:s:a:0 "handler=" -c copy -y -bsf:a aac_adtstoasc "D:\\download\\\xb0\xae\xcb\xc0\xbb\xfa2\xa3\xac2.mp4"
+ffmpeg version N-94813-g85386c36e3-ffmpeg-for-N_m3u8DL-CLI Copyright (c) 2000-2019 the FFmpeg developers
+  built with gcc 8.2.0 (GCC)
+  libavutil      56. 35.100 / 56. 35.100
+  libavcodec     58. 56.101 / 58. 56.101
+  libavformat    58. 32.104 / 58. 32.104
+  libavfilter     7. 58.102 /  7. 58.102
+  libavresample   4.  0.  0 /  4.  0.  0
+  libswresample   3.  6.100 /  3.  6.100
+Input #0, mpegts, from 'concat:Part_00.ts|Part_01.ts|Part_02.ts|Part_03.ts|Part_04.ts|Part_05.ts|Part_06.ts|Part_07.ts|Part_08.ts|Part_09.ts|Part_10.ts|Part_11.ts|Part_12.ts|Part_13.ts|Part_14.ts|Part_15.ts|Part_16.ts|Part_17.ts|Part_18.ts|Part_19.ts|Part_20.ts|Part_21.ts|':
+  Duration: 00:00:16.15, start: 1.460333, bitrate: 42627 kb/s
+  Program 1 
+    Metadata:
+      service_name    : Service01
+      service_provider: FFmpeg
+    Stream #0:0[0x100]: Video: h264 ([27][0][0][0] / 0x001B), yuv420p(progressive), 1080x606 [SAR 404:405 DAR 16:9], 24 fps, 24 tbr, 90k tbn, 48 tbc
+    Stream #0:1[0x101](und): Audio: aac ([15][0][0][0] / 0x000F), 44100 Hz, stereo, fltp, 58 kb/s
+Output #0, mp4, to 'D:\download\çˆ±æ­»æœº2ï¼Œ2.mp4':
+  Metadata:
+    date            : 2023-08-16T14:09:30.0903060+08:00
+    encoder         : Lavf58.32.104
+    Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(progressive), 1080x606 [SAR 404:405 DAR 16:9], q=2-31, 24 fps, 24 tbr, 90k tbn, 90k tbc
+    Stream #0:1(und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 58 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (copy)
+Press [q] to stop, [?] for help
+[mp4 @ 04368180] Non-monotonous DTS in output stream 0:1; previous: 27791652, current: 27789770; changing to 27791653. This may result in incorrect timestamps in the output file.
+[mp4 @ 04368180] Non-monotonous DTS in output stream 0:1; previous: 27791653, current: 27790793; changing to 27791654. This may result in incorrect timestamps in the output file.
+frame=19364 fps=0.0 q=-1.0 Lsize=   77593kB time=00:13:21.65 bitrate= 792.9kbits/s speed=2.29e+03x    
+video:71094kB audio:5807kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.899478%
