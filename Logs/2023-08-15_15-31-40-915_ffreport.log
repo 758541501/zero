@@ -1,37 +1,0 @@
-ffmpeg started on 2023-08-15 at 15:38:32
-Report written to "C:/Users/ÕÅº£Ñà/×ÀÃæ/rrs/N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG/Logs/2023-08-15_15-31-40-915_ffreport.log"
-Command line:
-"C:\\Users\\\xd5\xc5\xba\xa3\xd1\xe0\\\xd7\xc0\xc3\xe6\\rrs\\N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG\\ffmpeg.exe" -loglevel warning -i "concat:Part_000.ts|Part_001.ts|Part_002.ts|Part_003.ts|Part_004.ts|Part_005.ts|Part_006.ts|Part_007.ts|Part_008.ts|Part_009.ts|Part_010.ts|Part_011.ts|Part_012.ts|Part_013.ts|Part_014.ts|Part_015.ts|Part_016.ts|Part_017.ts|Part_018.ts|Part_019.ts|Part_020.ts|Part_021.ts|Part_022.ts|Part_023.ts|Part_024.ts|Part_025.ts|Part_026.ts|Part_027.ts|Part_028.ts|Part_029.ts|Part_030.ts|Part_031.ts|Part_032.ts|Part_033.ts|Part_034.ts|Part_035.ts|Part_036.ts|Part_037.ts|Part_038.ts|Part_039.ts|Part_040.ts|Part_041.ts|Part_042.ts|Part_043.ts|Part_044.ts|Part_045.ts|Part_046.ts|Part_047.ts|Part_048.ts|Part_049.ts|Part_050.ts|Part_051.ts|Part_052.ts|Part_053.ts|Part_054.ts|Part_055.ts|Part_056.ts|Part_057.ts|Part_058.ts|Part_059.ts|Part_060.ts|Part_061.ts|Part_062.ts|Part_063.ts|Part_064.ts|Part_065.ts|Part_066.ts|Part_067.ts|Part_068.ts|Part_069.ts|Part_070.ts|Part_071.ts|Part_072.ts|Part_073.ts|Part_074.ts|Part_075.ts|Part_076.ts|Part_077.ts|Part_078.ts|Part_079.ts|Part_080.ts|Part_081.ts|Part_082.ts|Part_083.ts|Part_084.ts|Part_085.ts|Part_086.ts|Part_087.ts|Part_088.ts|Part_089.ts|Part_090.ts|Part_091.ts|Part_092.ts|Part_093.ts|Part_094.ts|Part_095.ts|Part_096.ts|Part_097.ts|Part_098.ts|Part_099.ts|Part_100.ts|Part_101.ts|Part_102.ts|Part_103.ts|Part_104.ts|Part_105.ts|Part_106.ts|Part_107.ts|Part_108.ts|Part_109.ts|Part_110.ts|Part_111.ts|Part_112.ts|Part_113.ts|Part_114.ts|Part_115.ts|Part_116.ts|Part_117.ts|Part_118.ts|Part_119.ts|Part_120.ts|Part_121.ts|Part_122.ts|Part_123.ts|Part_124.ts|Part_125.ts|Part_126.ts|Part_127.ts|Part_128.ts|Part_129.ts|Part_130.ts|Part_131.ts|Part_132.ts|Part_133.ts|Part_134.ts|Part_135.ts|Part_136.ts|Part_137.ts|Part_138.ts|Part_139.ts|Part_140.ts|Part_141.ts|" -map "0:v?" -map "0:a?" -map "0:s?" -metadata "date=2023-08-15T15:38:32.5356304+08:00" -metadata "encoding_tool=" -metadata "title=" -metadata "copyright=" -metadata "comment=" -metadata:s:a:0 "handler_name=" -metadata:s:a:0 "handler=" -c copy -y -bsf:a aac_adtstoasc "D:\\download\\\xc4\xa7\xb9\xed.mp4"
-ffmpeg version N-94813-g85386c36e3-ffmpeg-for-N_m3u8DL-CLI Copyright (c) 2000-2019 the FFmpeg developers
-  built with gcc 8.2.0 (GCC)
-  libavutil      56. 35.100 / 56. 35.100
-  libavcodec     58. 56.101 / 58. 56.101
-  libavformat    58. 32.104 / 58. 32.104
-  libavfilter     7. 58.102 /  7. 58.102
-  libavresample   4.  0.  0 /  4.  0.  0
-  libswresample   3.  6.100 /  3.  6.100
-Input #0, mpegts, from 'concat:Part_000.ts|Part_001.ts|Part_002.ts|Part_003.ts|Part_004.ts|Part_005.ts|Part_006.ts|Part_007.ts|Part_008.ts|Part_009.ts|Part_010.ts|Part_011.ts|Part_012.ts|Part_013.ts|Part_014.ts|Part_015.ts|Part_016.ts|Part_017.ts|Part_018.ts|Part_019.ts|Part_020.ts|Part_021.ts|Part_022.ts|Part_023.ts|Part_024.ts|Part_025.ts|Part_026.ts|Part_027.ts|Part_028.ts|Part_029.ts|Part_030.ts|Part_031.ts|Part_032.ts|Part_033.ts|Part_034.ts|Part_035.ts|Part_036.ts|Part_037.ts|Part_038.ts|Part_039.ts|Part_040.ts|Part_041.ts|Part_042.ts|Part_043.ts|Part_044.ts|Part_045.ts|Part_046.ts|Part_047.ts|Part_048.ts|Part_049.ts|Part_050.ts|Part_051.ts|Part_052.ts|Part_053.ts|Part_054.ts|Part_055.ts|Part_056.ts|Part_057.ts|Part_058.ts|Part_059.ts|Part_060.ts|Part_061.ts|Part_062.ts|Part_063.ts|Part_064.ts|Part_065.ts|Part_066.ts|Part_067.ts|Part_068.ts|Part_069.ts|Part_070.ts|Part_071.ts|Part_072.ts|Part_073.ts|Part_074.ts|Part_075.ts|Part_076.ts|Part_077.ts|Part_078.ts|Part_079.ts|Part_080.ts|Part_081.ts|Part_082  Duration: 00:00:25.97, start: 1.460422, bitrate: 189359 kb/s
-  Program 1 
-    Metadata:
-      service_name    : Service01
-      service_provider: FFmpeg
-    Stream #0:0[0x100]: Video: h264 ([27][0][0][0] / 0x001B), yuv420p(progressive), 1080x606 [SAR 404:405 DAR 16:9], 23.98 fps, 23.98 tbr, 90k tbn, 47.95 tbc
-    Stream #0:1[0x101](und): Audio: aac ([15][0][0][0] / 0x000F), 44100 Hz, stereo, fltp, 61 kb/s
-Output #0, mp4, to 'D:\download\é­”é¬¼.mp4':
-  Metadata:
-    date            : 2023-08-15T15:38:32.5356304+08:00
-    encoder         : Lavf58.32.104
-    Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(progressive), 1080x606 [SAR 404:405 DAR 16:9], q=2-31, 23.98 fps, 23.98 tbr, 90k tbn, 90k tbc
-    Stream #0:1(und): Audio: aac (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 61 kb/s
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-  Stream #0:1 -> #0:1 (copy)
-Press [q] to stop, [?] for help
-[mp4 @ 048f0800] Non-monotonous DTS in output stream 0:1; previous: 27779885, current: 27777477; changing to 27779886. This may result in incorrect timestamps in the output file.
-[mp4 @ 048f0800] Non-monotonous DTS in output stream 0:1; previous: 27779886, current: 27778501; changing to 27779887. This may result in incorrect timestamps in the output file.
-[mp4 @ 048f0800] Non-monotonous DTS in output stream 0:1; previous: 27779887, current: 27779524; changing to 27779888. This may result in incorrect timestamps in the output file.
-frame=21766 fps=0.0 q=-1.0 size=  100864kB time=00:15:02.47 bitrate= 915.6kbits/s speed=1.8e+03x    frame=46487 fps=46441 q=-1.0 size=  203776kB time=00:32:13.55 bitrate= 863.4kbits/s speed=1.93e+03x    frame=71188 fps=47423 q=-1.0 size=  311040kB time=00:49:23.78 bitrate= 859.7kbits/s speed=1.97e+03x    [mp4 @ 048f0800] Non-monotonous DTS in output stream 0:1; previous: 138381615, current: 138379128; changing to 138381616. This may result in incorrect timestamps in the output file.
-[mp4 @ 048f0800] Non-monotonous DTS in output stream 0:1; previous: 138381616, current: 138380152; changing to 138381617. This may result in incorrect timestamps in the output file.
-[mp4 @ 048f0800] Non-monotonous DTS in output stream 0:1; previous: 138381617, current: 138381175; changing to 138381618. This may result in incorrect timestamps in the output file.
-frame=90710 fps=45310 q=-1.0 size=  390656kB time=01:02:52.77 bitrate= 848.2kbits/s speed=1.88e+03x    frame=112384 fps=44910 q=-1.0 size=  474368kB time=01:17:56.76 bitrate= 830.9kbits/s speed=1.87e+03x    frame=132464 fps=44110 q=-1.0 size=  546048kB time=01:31:54.26 bitrate= 811.2kbits/s speed=1.84e+03x    frame=133985 fps=43680 q=-1.0 Lsize=  556640kB time=01:32:57.82 bitrate= 817.5kbits/s speed=1.82e+03x    
-video:506976kB audio:44263kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 0.979821%
